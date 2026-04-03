@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Herta</string>
+    <string name="channel_name">Herta Music Player</string>
+    <string name="channel_description">Music playback controls</string>
+</resources>

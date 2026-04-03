@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="deep_space">#0A0814</color>
+    <color name="midnight_purple">#1A1535</color>
+    <color name="royal_purple">#4A3A8A</color>
+    <color name="lavender_mist">#B39DDB</color>
+    <color name="icy_blue">#ADD8FF</color>
+    <color name="star_white">#F0ECFF</color>
+    <color name="gold_accent">#FFD580</color>
+    <color name="dark_brown">#3E2723</color>
+</resources>

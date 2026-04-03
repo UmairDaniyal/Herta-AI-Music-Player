@@ -1,0 +1,12 @@
+# Project exclude paths
+/.gradle/
+/app/build/
+/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/
+/app/build/intermediates/javac/debugAndroidTest/compileDebugAndroidTestJavaWithJavac/classes/
+/build/
+
+# Local configuration
+local.properties
+.idea/
+*.iml
+.DS_Store
